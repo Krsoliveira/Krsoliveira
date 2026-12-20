@@ -93,15 +93,15 @@ Plataforma de Planejamento e Controle da Produção com rastreabilidade do receb
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Krsoliveira/RAG---Pessoal-">RAG Pessoal</a></h3>
-      <p>Assistente que responde perguntas em linguagem natural com base em documentos próprios (Retrieval-Augmented Generation).</p>
+      <h3><a href="https://github.com/Krsoliveira/rag-cloud-gcp">RAG Cloud GCP</a></h3>
+      <p>Plataforma RAG multiusuário com busca híbrida, OCR e chat com citações verificadas sobre documentos próprios.</p>
       <ul>
-        <li>Upload de PDF, DOCX e TXT, com OCR de escaneados</li>
-        <li>Busca semântica com filtro por categoria</li>
-        <li>Ingestão assíncrona por fila</li>
-        <li>Chat com histórico por usuário</li>
+        <li>Arquitetura hexagonal Java 21 (Spring Boot) e PostgreSQL com pgvector (HNSW + busca lexical + RRF)</li>
+        <li>Pipeline GCP (Cloud Storage, Document AI, Cloud Tasks, Vertex AI e Gemini) com modo local reproduzível</li>
+        <li>Autenticação JWT com rotação de refresh token, isolamento BOLA por usuário e rate limiting</li>
+        <li>CI rígido com Testcontainers, SAST (CodeQL/Semgrep), DAST (OWASP ZAP), Trivy e SBOM CycloneDX</li>
       </ul>
-      <sub><b>JavaScript · Node.js · Express · Java · Google Cloud (Vertex AI, Document AI, Cloud Tasks)</b></sub>
+      <sub><b>Java 21 · Spring Boot · React · TypeScript · PostgreSQL (pgvector) · Google Cloud (Vertex AI, Document AI, Cloud Tasks)</b></sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Krsoliveira/Jogo-da-forca-web">Jogo da Forca Web</a></h3>
