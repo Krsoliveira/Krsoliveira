@@ -4,14 +4,14 @@
 
 # KAIQUE RAFAEL
 
-**Automação, Software & Engenharia · C#, Java, Python e TypeScript · Revit/BIM · Controle Interno · Cloud & Segurança**
+**Automação, Software & Engenharia · C#, Java, Python e TypeScript · Autodesk/BIM · Controle Interno · Cloud & Segurança**
 
 Analista de Controle Interno e desenvolvedor que usa engenharia de software, automação e dados para transformar processos técnicos e operacionais em soluções rastreáveis e auditáveis.
 
 ![Aberto a oportunidades](https://img.shields.io/badge/ABERTO_A_OPORTUNIDADES-161B22?style=for-the-badge&logoColor=white)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaique-rafael-oliveira/)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-161B22?style=for-the-badge&logo=vercel&logoColor=white)](https://portifolio-gray-nu-53.vercel.app)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-161B22?style=for-the-badge)](https://krsoliveira.com.br/)
 [![E-mail](https://img.shields.io/badge/E--mail-161B22?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kaiquerafael118@gmail.com)
 
 </div>
@@ -20,9 +20,9 @@ Analista de Controle Interno e desenvolvedor que usa engenharia de software, aut
 
 ## Sobre
 
-Desenvolvo sistemas, APIs e automações com **C#/.NET, Java, Python e TypeScript**, unindo engenharia de software, **automação em Engenharia Civil/BIM (Revit)** e práticas de **cloud e segurança**. Minha atuação como **Analista de Controle Interno** traz uma visão prática de **controle, rastreabilidade e qualidade de dados**, que levo para cada solução que construo.
+Desenvolvo sistemas, APIs e automações com **C#/.NET, Java, Python e TypeScript**, unindo engenharia de software, **automação de softwares Autodesk, com foco atual em Revit/BIM** e práticas de **cloud e segurança**. Minha atuação como **Analista de Controle Interno** traz uma visão prática de **controle, rastreabilidade e qualidade de dados**, que levo para cada solução que construo.
 
-**Estou aberto a oportunidades** em engenharia de software (backend ou full stack), automação em engenharia/BIM e soluções orientadas a dados e controle interno.
+**Estou aberto a oportunidades** em engenharia de software (backend ou full stack), automação em engenharia e Autodesk/BIM e soluções orientadas a dados e controle interno.
 
 <table width="100%">
   <tr>
@@ -30,7 +30,7 @@ Desenvolvo sistemas, APIs e automações com **C#/.NET, Java, Python e TypeScrip
     <td width="78%">C# (.NET) · Java (Spring Boot) · Python (FastAPI, Django, Flask) · TypeScript (Node.js)</td>
   </tr>
   <tr>
-    <td><b>Engenharia &amp; BIM</b></td>
+    <td><b>Engenharia &amp; Autodesk</b></td>
     <td>Autodesk Revit API · pyRevit · Motor de cálculo em Python</td>
   </tr>
   <tr>
@@ -39,7 +39,7 @@ Desenvolvo sistemas, APIs e automações com **C#/.NET, Java, Python e TypeScrip
   </tr>
   <tr>
     <td><b>Cloud &amp; Segurança</b></td>
-    <td>Docker · Google Cloud · GitHub Actions (DevSecOps) · Auth &amp; RLS</td>
+    <td>Docker · Railway · Google Cloud · GitHub Actions (DevSecOps) · Auth &amp; RLS</td>
   </tr>
 </table>
 
@@ -78,9 +78,30 @@ Plataforma RAG multiusuário com busca híbrida, OCR e chat com citações verif
 
 <sub><b>Java 21 · Spring Boot · React · TypeScript · PostgreSQL (pgvector) · Google Cloud (Vertex AI, Document AI, Cloud Tasks)</b></sub>
 
+### [SGA — Sistema de Gestão de Auditorias](https://github.com/Krsoliveira/SGA_WEB)
+
+Plataforma corporativa para gestão ponta a ponta de auditorias operacionais e Controles Internos.
+
+- **Fluxo hierárquico e revisão item a item** (`ABERTA → RESPONDIDA → SANADA`), com segregação de funções e trilha auditável
+- **Execução padronizada e evidências**, com catálogo versionado de atividades, upload validado por assinatura mágica e cálculo de nota no domínio
+- **Pendências, recuperações financeiras e planejamento anual** (`T1–T4`) com acompanhamento de reincidências
+- **Relatório executivo em PDF** (ReportLab, geração stateless) e CI automatizado
+
+<sub><b>Python · FastAPI · React · TypeScript · PostgreSQL · ReportLab</b></sub>
+
+### [Análise Comercial — Varejo (Power BI)](https://github.com/Krsoliveira/portfolio-analise-comercial)
+
+Relatório de Power BI acompanhando faturamento, margem, curva ABC, lojas, clientes e devoluções de uma rede varejista fictícia (306 lojas em 34 países) — [ver relatório online interativo](https://app.powerbi.com/view?r=eyJrIjoiMGE1YWFmMTMtZTZjYS00NzE1LWIwOWUtMTZiZWI1YWUyOGRiIiwidCI6IjA2NWE1ZTM3LTFkMzUtNGNlZC04MjM0LTdhNjM2YjAxMjdkYiJ9&pageName=capa).
+
+- **Modelo estrela** (2 fatos e 4 dimensões) com agregações implícitas desligadas e métricas em medidas DAX explícitas
+- **Curva ABC dinâmica** e comparação YoY ajustada ao mesmo período (`dCalendario[Tem Vendas]`)
+- **Seis páginas em tema escuro** com filtros sincronizados, Power Query com fonte única e limites da base documentados
+
+<sub><b>Power BI · DAX · Power Query · Modelagem Estrela</b></sub>
+
 ---
 
-## Engenharia & BIM (repositórios privados)
+## Engenharia & Autodesk (repositórios privados)
 
 <div align="center">
   <img src="./assets/capa-engenharia-bim.png" alt="Ilustração em estilo blueprint técnico de modelagem estrutural BIM e nós paramétricos de automação" width="760" />
@@ -117,9 +138,8 @@ Projetos de automação voltados a engenharia civil e modelagem BIM. Os reposit�
 
 Projetos pessoais em evolução, sem links enquanto os repositórios forem privados.
 
-- **SGA — Gestão de Auditorias**: sistema web para auditorias operacionais com fluxo de elaboração, revisão, aprovação e conclusão, controle de perfis, upload de evidências e rastreabilidade. `Python · FastAPI · React · PostgreSQL`
-- **Registro de Ponto**: controle de marcações com máquina de estados, banco de horas e trilha auditável. `Java 21 · Spring Boot · PostgreSQL 17`
-- **Gerente de Contas**: painel de assinaturas e contas recorrentes com isolamento de dados por usuário no banco (Row-Level Security) e autenticação com Better Auth. `Next.js · TypeScript · Better Auth · PostgreSQL (RLS)`
+- **Registro de Ponto**: controle de marcações com máquina de estados, banco de horas e trilha auditável. `Java 21 · Spring Boot · PostgreSQL 17 · Railway`
+- **Gerente de Contas**: painel de assinaturas e contas recorrentes com isolamento de dados por usuário no banco (Row-Level Security) e autenticação com Better Auth. `Next.js · TypeScript · Better Auth · PostgreSQL (RLS) · Railway`
 - **Health Tracker Infantil**: histórico de saúde infantil com verificação de posse dos dados em toda consulta no servidor. `Next.js · TypeScript · Prisma · Zod · PostgreSQL`
 - **Laboratórios de arquitetura**: estudos de microsserviços, análise de dados de supply chain e simulação de integração ERP.
 
@@ -188,7 +208,7 @@ Sistemas desenvolvidos no contexto corporativo de Controle Interno. Como os repo
     </td>
   </tr>
   <tr>
-    <td><b>Engenharia &amp; BIM</b></td>
+    <td><b>Engenharia &amp; Autodesk</b></td>
     <td>
       <img src="https://img.shields.io/badge/.NET-161B22?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
       <img src="https://img.shields.io/badge/Revit_API-161B22?style=flat-square&logo=autodesk&logoColor=white" alt="Revit API" />
@@ -229,6 +249,7 @@ Sistemas desenvolvidos no contexto corporativo de Controle Interno. Como os repo
     <td><b>Cloud e deploy</b></td>
     <td>
       <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Railway-161B22?style=flat-square&logo=railway&logoColor=white" alt="Railway" />
       <img src="https://img.shields.io/badge/Google_Cloud-161B22?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
       <img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
     </td>
@@ -293,7 +314,7 @@ Padrões que sigo em projetos novos e que aplico progressivamente nos existentes
   </tr>
   <tr>
     <td><b>Análise e Desenvolvimento de Sistemas</b></td>
-    <td>Requisitos concluídos; falta finalizar o semestre e fazer o ENADE para a colação de grau</td>
+    <td>Carga horária concluída; aguardando confirmação do ENADE e colação de grau</td>
   </tr>
   <tr>
     <td><b>Engenharia Civil</b></td>
