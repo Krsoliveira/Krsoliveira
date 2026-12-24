@@ -47,11 +47,11 @@ Desenvolvo sistemas, APIs e automações com **C#/.NET, Java, Python e TypeScrip
 
 ---
 
-## Projeto em destaque
+## Projetos públicos em destaque
 
 <div align="center">
 <a href="https://github.com/Krsoliveira/pcp-inteligente-producao">
-  <img src="https://raw.githubusercontent.com/Krsoliveira/pcp-inteligente-producao/main/docs/imagens/dashboard.png" alt="Dashboard do PCP Inteligente com indicadores de produção" width="760" />
+  <img src="https://raw.githubusercontent.com/Krsoliveira/pcp-inteligente-producao/main/docs/imagens/dashboard-2026-10.png" alt="Dashboard do PCP Inteligente com indicadores de produção" width="760" />
 </a>
 </div>
 
@@ -66,6 +66,17 @@ Plataforma de Planejamento e Controle da Produção com rastreabilidade do receb
 - **30 ADRs** registrando o porquê de cada decisão de arquitetura
 
 <sub><b>Java 21 · Spring Boot · React · TypeScript · PostgreSQL · Flyway · Docker · GitHub Actions</b></sub>
+
+### [RAG Cloud GCP](https://github.com/Krsoliveira/rag-cloud-gcp)
+
+Plataforma RAG multiusuário com busca híbrida, OCR e chat com citações verificadas sobre documentos próprios.
+
+- **Arquitetura hexagonal** Java 21 (Spring Boot) e PostgreSQL com pgvector (HNSW + busca lexical + RRF)
+- **Pipeline GCP** (Cloud Storage, Document AI, Cloud Tasks, Vertex AI e Gemini) com modo local reproduzível
+- **Autenticação JWT** com rotação de refresh token, isolamento BOLA por usuário e rate limiting
+- **CI rígido** com Testcontainers, SAST (CodeQL/Semgrep), DAST (OWASP ZAP), Trivy e SBOM CycloneDX
+
+<sub><b>Java 21 · Spring Boot · React · TypeScript · PostgreSQL (pgvector) · Google Cloud (Vertex AI, Document AI, Cloud Tasks)</b></sub>
 
 ---
 
@@ -110,7 +121,7 @@ Projetos pessoais em evolução, sem links enquanto os repositórios forem priva
 - **Registro de Ponto**: controle de marcações com máquina de estados, banco de horas e trilha auditável. `Java 21 · Spring Boot · PostgreSQL 17`
 - **Gerente de Contas**: painel de assinaturas e contas recorrentes com isolamento de dados por usuário no banco (Row-Level Security) e autenticação com Better Auth. `Next.js · TypeScript · Better Auth · PostgreSQL (RLS)`
 - **Health Tracker Infantil**: histórico de saúde infantil com verificação de posse dos dados em toda consulta no servidor. `Next.js · TypeScript · Prisma · Zod · PostgreSQL`
-- **Laboratórios de arquitetura**: estudos de microsserviços, análise de dados de supply chain, RAG sobre documentos próprios e simulação de integração ERP.
+- **Laboratórios de arquitetura**: estudos de microsserviços, análise de dados de supply chain e simulação de integração ERP.
 
 ---
 
