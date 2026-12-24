@@ -1,17 +1,18 @@
 <div align="center">
 
+<img src="./assets/banner-perfil.png" alt="Ilustração em estilo blueprint técnico integrando engenharia civil e BIM, software, PCP e controle interno" width="100%" />
+
 # KAIQUE RAFAEL
 
-**Desenvolvedor Full Stack · Java, Python e JavaScript/TypeScript · APIs REST, aplicações web e dados**
+**Automação, Software & Engenharia · C#, Java, Python e TypeScript · Revit/BIM · Controle Interno · Cloud & Segurança**
 
-Auditor Interno que usa código e dados para transformar processos manuais em análises reproduzíveis e auditáveis.
+Analista de Controle Interno e desenvolvedor que usa engenharia de software, automação e dados para transformar processos técnicos e operacionais em soluções rastreáveis e auditáveis.
 
-![Aberto a oportunidades](https://img.shields.io/badge/ABERTO_A_OPORTUNIDADES-000000?style=for-the-badge)
+![Aberto a oportunidades](https://img.shields.io/badge/ABERTO_A_OPORTUNIDADES-161B22?style=for-the-badge&logoColor=white)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaique-rafael-oliveira-858294166/)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portifolio-gray-nu-53.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krsoliveira)
-[![E-mail](https://img.shields.io/badge/E--mail-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kaiquerafael118@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaique-rafael-oliveira/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-161B22?style=for-the-badge&logo=vercel&logoColor=white)](https://portifolio-gray-nu-53.vercel.app)
+[![E-mail](https://img.shields.io/badge/E--mail-161B22?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kaiquerafael118@gmail.com)
 
 </div>
 
@@ -19,34 +20,38 @@ Auditor Interno que usa código e dados para transformar processos manuais em an
 
 ## Sobre
 
-Desenvolvo sistemas web e APIs com **Java, Python e JavaScript/TypeScript**, com atenção a segurança, testes e documentação. Minha atuação em auditoria me dá uma visão prática de **controle, rastreabilidade e qualidade de dados**, que levo para as soluções que construo.
+Desenvolvo sistemas, APIs e automações com **C#/.NET, Java, Python e TypeScript**, unindo engenharia de software, **automação em Engenharia Civil/BIM (Revit)** e práticas de **cloud e segurança**. Minha atuação como **Analista de Controle Interno** traz uma visão prática de **controle, rastreabilidade e qualidade de dados**, que levo para cada solução que construo.
 
-**Estou aberto a oportunidades** como desenvolvedor (backend ou full stack). Falo com quem trabalha com Java e Spring Boot, Python e dados, ou integração com ERP.
+**Estou aberto a oportunidades** em engenharia de software (backend ou full stack), automação em engenharia/BIM e soluções orientadas a dados e controle interno.
 
 <table width="100%">
   <tr>
-    <td width="18%"><b>Backend</b></td>
-    <td width="82%">Java (Spring Boot) · Python (FastAPI, Flask, Django) · Node.js</td>
+    <td width="22%"><b>Backend &amp; Automação</b></td>
+    <td width="78%">C# (.NET) · Java (Spring Boot) · Python (FastAPI, Django, Flask) · TypeScript (Node.js)</td>
   </tr>
   <tr>
-    <td><b>Frontend</b></td>
-    <td>React · TypeScript · Next.js · HTML · CSS</td>
+    <td><b>Engenharia &amp; BIM</b></td>
+    <td>Autodesk Revit API · pyRevit · Motor de cálculo em Python</td>
   </tr>
   <tr>
-    <td><b>Dados</b></td>
-    <td>PostgreSQL · SQL Server · Pandas · Power BI · SAP</td>
+    <td><b>Frontend &amp; Dados</b></td>
+    <td>React · Next.js · TypeScript · PostgreSQL · SQL Server · Pandas · Power BI</td>
+  </tr>
+  <tr>
+    <td><b>Cloud &amp; Segurança</b></td>
+    <td>Docker · Google Cloud · GitHub Actions (DevSecOps) · Auth &amp; RLS</td>
   </tr>
 </table>
 
-> Em projetos existentes, a stack do projeto prevalece. Em projetos novos, escolho entre Java, Python e JavaScript conforme o problema.
+> Em projetos existentes, a stack do projeto prevalece. Em projetos novos, escolho entre C#, Java, Python e TypeScript conforme o domínio do problema.
 
 ---
 
-## Projeto em destaque
+## Projetos públicos em destaque
 
 <div align="center">
 <a href="https://github.com/Krsoliveira/pcp-inteligente-producao">
-  <img src="https://raw.githubusercontent.com/Krsoliveira/pcp-inteligente-producao/main/docs/imagens/dashboard-2026-10.png" alt="Dashboard do PCP Inteligente com indicadores de produção" width="760"/>
+  <img src="https://raw.githubusercontent.com/Krsoliveira/pcp-inteligente-producao/main/docs/imagens/dashboard-2026-10.png" alt="Dashboard do PCP Inteligente com indicadores de produção" width="760" />
 </a>
 </div>
 
@@ -58,120 +63,113 @@ Plataforma de Planejamento e Controle da Produção com rastreabilidade do receb
 - **Listas técnicas (BOM) versionadas**, ordens com máquina de estados e consumo planejado × real com desvio justificado
 - **Mais de 100 testes**, com Testcontainers sobre PostgreSQL real
 - **Segurança**: JWT, BCrypt, erros no padrão RFC 9457 e CI com CodeQL, Semgrep, Gitleaks, Trivy e OWASP Dependency-Check
-- **10 ADRs** registrando o porquê de cada decisão de arquitetura
+- **30 ADRs** registrando o porquê de cada decisão de arquitetura
 
 <sub><b>Java 21 · Spring Boot · React · TypeScript · PostgreSQL · Flyway · Docker · GitHub Actions</b></sub>
 
+### [RAG Cloud GCP](https://github.com/Krsoliveira/rag-cloud-gcp)
+
+Plataforma RAG multiusuário com busca híbrida, OCR e chat com citações verificadas sobre documentos próprios.
+
+- **Arquitetura hexagonal** Java 21 (Spring Boot) e PostgreSQL com pgvector (HNSW + busca lexical + RRF)
+- **Pipeline GCP** (Cloud Storage, Document AI, Cloud Tasks, Vertex AI e Gemini) com modo local reproduzível
+- **Autenticação JWT** com rotação de refresh token, isolamento BOLA por usuário e rate limiting
+- **CI rígido** com Testcontainers, SAST (CodeQL/Semgrep), DAST (OWASP ZAP), Trivy e SBOM CycloneDX
+
+<sub><b>Java 21 · Spring Boot · React · TypeScript · PostgreSQL (pgvector) · Google Cloud (Vertex AI, Document AI, Cloud Tasks)</b></sub>
+
 ---
 
-## Outros projetos públicos
+## Engenharia & BIM (repositórios privados)
+
+<div align="center">
+  <img src="./assets/capa-engenharia-bim.png" alt="Ilustração em estilo blueprint técnico de modelagem estrutural BIM e nós paramétricos de automação" width="760" />
+</div>
+
+Projetos de automação voltados a engenharia civil e modelagem BIM. Os repositórios permanecem privados enquanto passam por consolidação e documentação — por isso estão descritos sem links.
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Krsoliveira/Sistema-bancario-DIO_PRO">Sistema Bancário</a></h3>
-      <p>API REST com interface web para operações bancárias, com autenticação e documentação interativa.</p>
-      <ul>
-        <li>Autenticação JWT e senhas com bcrypt</li>
-        <li>Contas corrente, poupança e investimento</li>
-        <li>Depósito, saque, transferência e PIX por CPF</li>
-        <li>Documentação OpenAPI (Swagger) em <code>/docs</code></li>
-      </ul>
-      <sub><b>Python · FastAPI · SQLAlchemy · Pydantic · SQLite · Bootstrap</b></sub>
+    <td width="33%" valign="top">
+      <h3>Engineering-BIM</h3>
+      <p><i>Repositório privado</i></p>
+      <p>Add-in para Autodesk Revit em C#/.NET voltado à automação de rotinas técnicas, com arquitetura em camadas, testes de arquitetura e decisões registradas em ADRs.</p>
+      <sub><b>C# · .NET · Revit API · Arquitetura em camadas · Testes de arquitetura · ADRs</b></sub>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Krsoliveira/sga-web-flask">SGA — Gestão de Auditorias</a></h3>
-      <p>Sistema web para conduzir auditorias operacionais com fluxo de aprovação e rastreabilidade.</p>
-      <ul>
-        <li>Fluxo: elaboração, revisão, aprovação e conclusão</li>
-        <li>Perfis de acesso: Admin, Manager e Auditor</li>
-        <li>Upload de evidências e geração de PDF</li>
-        <li>Filtros por status, filial e categoria</li>
-      </ul>
-      <sub><b>Python · Flask · SQLAlchemy · ReportLab · Bootstrap</b></sub>
+    <td width="33%" valign="top">
+      <h3>revit-casa</h3>
+      <p><i>Repositório privado</i></p>
+      <p>Extensão em pyRevit criada para acelerar tarefas repetitivas de modelagem e checagem diretamente dentro do Autodesk Revit.</p>
+      <sub><b>Python · pyRevit · Revit API</b></sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Krsoliveira/rag-cloud-gcp">RAG Cloud GCP</a></h3>
-      <p>Plataforma RAG multiusuário com busca híbrida, OCR e chat com citações verificadas sobre documentos próprios.</p>
-      <ul>
-        <li>Arquitetura hexagonal Java 21 (Spring Boot) e PostgreSQL com pgvector (HNSW + busca lexical + RRF)</li>
-        <li>Pipeline GCP (Cloud Storage, Document AI, Cloud Tasks, Vertex AI e Gemini) com modo local reproduzível</li>
-        <li>Autenticação JWT com rotação de refresh token, isolamento BOLA por usuário e rate limiting</li>
-        <li>CI rígido com Testcontainers, SAST (CodeQL/Semgrep), DAST (OWASP ZAP), Trivy e SBOM CycloneDX</li>
-      </ul>
-      <sub><b>Java 21 · Spring Boot · React · TypeScript · PostgreSQL (pgvector) · Google Cloud (Vertex AI, Document AI, Cloud Tasks)</b></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Krsoliveira/Jogo-da-forca-web">Jogo da Forca Web</a></h3>
-      <p>Aplicação web full stack com backend em Flask e frontend em JavaScript puro, com testes automatizados.</p>
-      <ul>
-        <li>Single-Page Application consumindo API própria</li>
-        <li>Três níveis de dificuldade e cinco categorias</li>
-        <li>Layout responsivo</li>
-        <li>Pronto para deploy (Waitress, Procfile, Railway)</li>
-      </ul>
-      <sub><b>Python · Flask · JavaScript · Pytest</b></sub>
+    <td width="33%" valign="top">
+      <h3>Auxiliar de Engenharia</h3>
+      <p><i>Repositório privado</i></p>
+      <p>Calculadoras de campo e gestão de obra para engenharia civil, com motor de cálculo em Python puro (unidades validadas com Pint, testes com Hypothesis) e dossiê auditável.</p>
+      <sub><b>Python · FastAPI · Pint · Hypothesis · React · TypeScript · PostgreSQL</b></sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## Projetos corporativos (código privado)
+## Software, APIs & Dados (em preparação · repositórios privados)
 
-Sistemas desenvolvidos no contexto de Auditoria Interna. Os repositórios são privados, então descrevo apenas arquitetura e decisões técnicas.
+Projetos pessoais em evolução, sem links enquanto os repositórios forem privados.
+
+- **SGA — Gestão de Auditorias**: sistema web para auditorias operacionais com fluxo de elaboração, revisão, aprovação e conclusão, controle de perfis, upload de evidências e rastreabilidade. `Python · FastAPI · React · PostgreSQL`
+- **Registro de Ponto**: controle de marcações com máquina de estados, banco de horas e trilha auditável. `Java 21 · Spring Boot · PostgreSQL 17`
+- **Gerente de Contas**: painel de assinaturas e contas recorrentes com isolamento de dados por usuário no banco (Row-Level Security) e autenticação com Better Auth. `Next.js · TypeScript · Better Auth · PostgreSQL (RLS)`
+- **Health Tracker Infantil**: histórico de saúde infantil com verificação de posse dos dados em toda consulta no servidor. `Next.js · TypeScript · Prisma · Zod · PostgreSQL`
+- **Laboratórios de arquitetura**: estudos de microsserviços, análise de dados de supply chain e simulação de integração ERP.
+
+---
+
+## Atuação em Controle Interno (projetos corporativos privados)
+
+<div align="center">
+  <img src="./assets/capa-controle-interno.png" alt="Ilustração em estilo blueprint técnico de pipeline de dados, trilha de auditoria e escudo de segurança" width="760" />
+</div>
+
+Sistemas desenvolvidos no contexto corporativo de Controle Interno. Como os repositórios são privados, descrevo apenas arquitetura e decisões técnicas.
 
 <table width="100%">
   <tr>
     <td width="33%" valign="top">
-      <h3>Sistema de Auditoria (Java)</h3>
-      <p>Modernização de um sistema legado de auditoria, com API e interface web sobre o banco existente.</p>
+      <h3>Modernização de Sistema de Controle Interno</h3>
+      <p>API REST e interface web sobre banco legado SQL Server para dar rastreabilidade e velocidade ao fluxo operacional.</p>
       <ul>
         <li>API REST com Spring Boot 3 e Spring Data JPA</li>
-        <li>Autenticação JWT e Spring Security</li>
-        <li>Consultas nativas sobre banco legado SQL Server</li>
+        <li>Autenticação JWT com Spring Security</li>
+        <li>Consultas nativas sobre base legada SQL Server</li>
         <li>Interface em React com Vite</li>
       </ul>
       <sub><b>Java 17 · Spring Boot · React · SQL Server</b></sub>
     </td>
     <td width="33%" valign="top">
-      <h3>Plataforma SIAI</h3>
-      <p>Portal de auditoria interna desenvolvido em equipe, com mais de 800 commits e fluxo de branches e pull requests.</p>
+      <h3>Portal Corporativo de Governança e Indicadores</h3>
+      <p>Portal desenvolvido em equipe (+800 commits, fluxo de branches e pull requests) para gestão de indicadores e rotinas internas.</p>
       <ul>
         <li>Migração planejada de Spring Boot e React para Django</li>
         <li>Módulos de indicadores, atas e cronograma</li>
-        <li>Integração com IA generativa (Gemini)</li>
-        <li>Controle de acesso, criptografia de campos e Docker</li>
+        <li>Controle de acesso e criptografia de campos sensíveis</li>
+        <li>Integração com IA generativa e Docker</li>
       </ul>
       <sub><b>Python · Django · Docker · SQL Server</b></sub>
     </td>
     <td width="33%" valign="top">
-      <h3>Auditor Pro</h3>
-      <p>Ferramenta de análises de auditoria: o auditor envia arquivos, define parâmetros e recebe tabelas e Excel para validação.</p>
+      <h3>Ferramenta de Análises e ETL</h3>
+      <p>Plataforma onde o analista envia extrações, define parâmetros e recebe tabelas e planilhas prontas para validação.</p>
       <ul>
-        <li>ETL de relatórios SAP com regras de negócio</li>
-        <li>Pipeline: carga, validação, limpeza, transformação e exportação</li>
+        <li>ETL de relatórios ERP/SAP com regras de negócio</li>
+        <li>Pipeline de carga, validação, transformação e exportação</li>
         <li>Contrato OpenAPI e testes por análise</li>
         <li>Interface em React com Vite</li>
       </ul>
-      <sub><b>Python · Flask · Pandas · React · SAP</b></sub>
+      <sub><b>Python · Pandas · React · OpenAPI · SAP</b></sub>
     </td>
   </tr>
 </table>
-
----
-
-## Em desenvolvimento (repositórios privados)
-
-Projetos pessoais em andamento, ainda em ajuste, que serão publicados quando estiverem prontos.
-
-- **Auxiliar de Engenharia**: calculadoras de campo e gestão de obra para engenharia civil, com motor de cálculo em Python puro (unidades validadas com Pint, testes com Hypothesis) e dossiê auditável. FastAPI, React, TypeScript e PostgreSQL.
-- **Monitor de Pagamentos**: painel de assinaturas e contas recorrentes com isolamento de dados por usuário (RLS). Next.js, Supabase e PostgreSQL.
-- **Health Tracker Infantil**: histórico de saúde infantil, com checagem de posse dos dados em toda consulta. Next.js, Prisma, Zod e Supabase Auth.
-- **Registro de Ponto**: marcações com máquina de estados e banco de horas. Java 21, Spring Boot e SQL Server.
-- **Laboratórios de arquitetura**: microsserviços de e-commerce, análise de dados de supply chain, agente de IA com RAG e simulação de integração SAP.
 
 ---
 
@@ -179,68 +177,76 @@ Projetos pessoais em andamento, ainda em ajuste, que serão publicados quando es
 
 <table width="100%">
   <tr>
-    <td width="18%"><b>Linguagens</b></td>
-    <td width="82%">
-      <img src="https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white"/>
-      <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white"/>
-      <img src="https://img.shields.io/badge/SQL-000000?style=flat-square&logo=databricks&logoColor=white"/>
+    <td width="20%"><b>Linguagens</b></td>
+    <td width="80%">
+      <img src="https://img.shields.io/badge/C%23-161B22?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
+      <img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/SQL-161B22?style=flat-square" alt="SQL" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Engenharia &amp; BIM</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/.NET-161B22?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
+      <img src="https://img.shields.io/badge/Revit_API-161B22?style=flat-square&logo=autodesk&logoColor=white" alt="Revit API" />
+      <img src="https://img.shields.io/badge/pyRevit-161B22?style=flat-square&logo=python&logoColor=white" alt="pyRevit" />
     </td>
   </tr>
   <tr>
     <td><b>Backend</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Spring_Boot-000000?style=flat-square&logo=springboot&logoColor=white"/>
-      <img src="https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Django-000000?style=flat-square&logo=django&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Spring_Boot-161B22?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Django-161B22?style=flat-square&logo=django&logoColor=white" alt="Django" />
+      <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/JWT-161B22?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+      <img src="https://img.shields.io/badge/Better_Auth-161B22?style=flat-square&logo=betterauth&logoColor=white" alt="Better Auth" />
     </td>
   </tr>
   <tr>
     <td><b>Frontend</b></td>
     <td>
-      <img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&logo=tailwindcss&logoColor=white"/>
+      <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=white" alt="React" />
+      <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
     </td>
   </tr>
   <tr>
     <td><b>Dados e BI</b></td>
     <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=white"/>
-      <img src="https://img.shields.io/badge/SQL_Server-000000?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Pandas-000000?style=flat-square&logo=pandas&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Power_BI-000000?style=flat-square&logo=powerbi&logoColor=white"/>
-      <img src="https://img.shields.io/badge/SAP-000000?style=flat-square&logo=sap&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/SQL_Server-161B22?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+      <img src="https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+      <img src="https://img.shields.io/badge/Power_BI-161B22?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI" />
+      <img src="https://img.shields.io/badge/SAP-161B22?style=flat-square&logo=sap&logoColor=white" alt="SAP" />
     </td>
   </tr>
   <tr>
     <td><b>Cloud e deploy</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Google_Cloud-000000?style=flat-square&logo=googlecloud&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Supabase-000000?style=flat-square&logo=supabase&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Google_Cloud-161B22?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+      <img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
     </td>
   </tr>
   <tr>
     <td><b>Qualidade</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white"/>
-      <img src="https://img.shields.io/badge/GitHub_Actions-000000?style=flat-square&logo=githubactions&logoColor=white"/>
-      <img src="https://img.shields.io/badge/JUnit_5-000000?style=flat-square&logo=junit5&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Testcontainers-000000?style=flat-square&logo=testcontainers&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Pytest-000000?style=flat-square&logo=pytest&logoColor=white"/>
-      <img src="https://img.shields.io/badge/OpenAPI-000000?style=flat-square&logo=openapiinitiative&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-161B22?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+      <img src="https://img.shields.io/badge/JUnit_5-161B22?style=flat-square&logo=junit5&logoColor=white" alt="JUnit 5" />
+      <img src="https://img.shields.io/badge/Testcontainers-161B22?style=flat-square&logo=testcontainers&logoColor=white" alt="Testcontainers" />
+      <img src="https://img.shields.io/badge/Pytest-161B22?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" />
+      <img src="https://img.shields.io/badge/OpenAPI-161B22?style=flat-square&logo=openapiinitiative&logoColor=white" alt="OpenAPI" />
     </td>
   </tr>
 </table>
 
-**Segurança no CI:** CodeQL, Semgrep, Gitleaks, Trivy, OWASP Dependency-Check e Dependabot.
+**Segurança no CI:** CodeQL, Semgrep, Gitleaks, Trivy, OWASP Dependency-Check e Dependabot.  
 **Em estudo:** Redis, RabbitMQ, Kafka e Kubernetes.
 
 ---
@@ -264,7 +270,7 @@ Padrões que sigo em projetos novos e que aplico progressivamente nos existentes
   </tr>
   <tr>
     <td valign="top"><b>Qualidade</b></td>
-    <td>Testes de sucesso, erro e borda; todo bug vira teste; commits pequenos e reversíveis; <code>main</code> sempre pronta para deploy</td>
+    <td>Testes de sucesso, erro e borda; testes de arquitetura; todo bug vira teste; commits pequenos e reversíveis; <code>main</code> sempre pronta para deploy</td>
   </tr>
   <tr>
     <td valign="top"><b>Pipeline</b></td>
@@ -282,8 +288,8 @@ Padrões que sigo em projetos novos e que aplico progressivamente nos existentes
 
 <table width="100%">
   <tr>
-    <td width="30%"><b>Auditor Interno</b></td>
-    <td width="70%">Tecnologia aplicada à análise e à automação de processos</td>
+    <td width="34%"><b>Analista de Controle Interno</b></td>
+    <td width="66%">Tecnologia aplicada à análise, rastreabilidade e automação de processos</td>
   </tr>
   <tr>
     <td><b>Análise e Desenvolvimento de Sistemas</b></td>
@@ -296,10 +302,6 @@ Padrões que sigo em projetos novos e que aplico progressivamente nos existentes
   <tr>
     <td><b>Técnico em PCP</b></td>
     <td>Planejamento e Controle de Produção</td>
-  </tr>
-  <tr>
-    <td><b>Treinamentos</b></td>
-    <td>DIO, Javanauta e Hashtag Treinamentos</td>
   </tr>
 </table>
 
