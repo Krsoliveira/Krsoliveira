@@ -39,7 +39,7 @@ Desenvolvo sistemas, APIs e automações com **C#/.NET, Java, Python e TypeScrip
   </tr>
   <tr>
     <td><b>Cloud &amp; Segurança</b></td>
-    <td>Docker · Railway · Google Cloud · GitHub Actions (DevSecOps) · Auth &amp; RLS</td>
+    <td>Docker · Railway · Google Cloud · Terraform · GitHub Actions (DevSecOps) · Auth &amp; RLS</td>
   </tr>
 </table>
 
@@ -61,11 +61,23 @@ Plataforma de Planejamento e Controle da Produção com rastreabilidade do receb
 
 - **Clean Architecture e DDD**, com domínio em Java puro e regras de negócio nas entidades
 - **Listas técnicas (BOM) versionadas**, ordens com máquina de estados e consumo planejado × real com desvio justificado
-- **Mais de 100 testes**, com Testcontainers sobre PostgreSQL real
-- **Segurança**: JWT, BCrypt, erros no padrão RFC 9457 e CI com CodeQL, Semgrep, Gitleaks, Trivy e OWASP Dependency-Check
-- **30 ADRs** registrando o porquê de cada decisão de arquitetura
+- **1.600+ testes**, com Testcontainers sobre PostgreSQL real
+- **Segurança**: JWT, BCrypt, erros no padrão RFC 9457 e CI com CodeQL, Semgrep, Gitleaks, Trivy e OWASP Dependency-Check; DAST com OWASP ZAP
+- **40+ ADRs** registrando o porquê de cada decisão de arquitetura
+- **Cloud**: deploy sob demanda no Google Cloud com Terraform e ambiente de staging no Railway
 
-<sub><b>Java 21 · Spring Boot · React · TypeScript · PostgreSQL · Flyway · Docker · GitHub Actions</b></sub>
+<sub><b>Java 21 · Spring Boot · React · TypeScript · PostgreSQL · Flyway · Docker · GitHub Actions · Terraform · Google Cloud · Railway</b></sub>
+
+### [Engineering-BIM](https://github.com/Krsoliveira/Engineering-BIM)
+
+Add-in em C# para Autodesk Revit 2026 que automatiza tarefas de modelagem, levantamento e exportação em projetos de Engenharia Civil e BIM.
+
+- **11 comandos** na ribbon do Revit, incluindo criação de níveis, plantas, paredes e pisos, levantamento de paredes e exportação em PNG e IFC
+- **Arquitetura em camadas**, com regras de domínio independentes da API do Revit
+- **493 testes aprovados** localmente em 25/12/2026, incluindo testes de arquitetura
+- **ADRs** registrando as decisões de arquitetura e seus limites
+
+<sub><b>C# · .NET · Revit API · Arquitetura em camadas · Testes de arquitetura · ADRs</b></sub>
 
 ### [RAG Cloud GCP](https://github.com/Krsoliveira/rag-cloud-gcp)
 
@@ -73,10 +85,22 @@ Plataforma RAG multiusuário com busca híbrida, OCR e chat com citações verif
 
 - **Arquitetura hexagonal** Java 21 (Spring Boot) e PostgreSQL com pgvector (HNSW + busca lexical + RRF)
 - **Pipeline GCP** (Cloud Storage, Document AI, Cloud Tasks, Vertex AI e Gemini) com modo local reproduzível
-- **Autenticação JWT** com rotação de refresh token, isolamento BOLA por usuário e rate limiting
+- **Autenticação JWT** com rotação de refresh token, proteção contra BOLA (isolamento por usuário) e rate limiting
 - **CI rígido** com Testcontainers, SAST (CodeQL/Semgrep), DAST (OWASP ZAP), Trivy e SBOM CycloneDX
 
 <sub><b>Java 21 · Spring Boot · React · TypeScript · PostgreSQL (pgvector) · Google Cloud (Vertex AI, Document AI, Cloud Tasks)</b></sub>
+
+### [PontoApp — Registro de Ponto](https://github.com/Krsoliveira/Registros_Ponto)
+
+Sistema de controle de ponto eletrônico para equipes, modelado a partir dos requisitos do REP-P (registro de ponto por programa, Portaria MTP 671/2021). O projeto não afirma conformidade legal.
+
+- **Marcações imutáveis** no banco de dados
+- **NSR e hash SHA-256 encadeado**: cada marcação recebe um número sequencial e um hash ligado à anterior, permitindo detectar adulterações
+- **Correções sem exclusão**: ajustes são registrados sem apagar o histórico
+- **Trilha de auditoria imutável** e perfil de auditor somente leitura
+- **Mais de 500 testes**, com Testcontainers sobre PostgreSQL real
+
+<sub><b>Java 21 · Spring Boot · PostgreSQL 17 · Railway</b></sub>
 
 ### [SGA — Sistema de Gestão de Auditorias](https://github.com/Krsoliveira/SGA_WEB)
 
@@ -111,19 +135,13 @@ Projetos de automação voltados a engenharia civil e modelagem BIM. Os reposit�
 
 <table width="100%">
   <tr>
-    <td width="33%" valign="top">
-      <h3>Engineering-BIM</h3>
-      <p><i>Repositório privado</i></p>
-      <p>Add-in para Autodesk Revit em C#/.NET voltado à automação de rotinas técnicas, com arquitetura em camadas, testes de arquitetura e decisões registradas em ADRs.</p>
-      <sub><b>C# · .NET · Revit API · Arquitetura em camadas · Testes de arquitetura · ADRs</b></sub>
-    </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>revit-casa</h3>
       <p><i>Repositório privado</i></p>
-      <p>Extensão em pyRevit criada para acelerar tarefas repetitivas de modelagem e checagem diretamente dentro do Autodesk Revit.</p>
+      <p>Extensão pyRevit para Autodesk Revit 2026 que reconstrói, a partir do DWG, a planta de uma casa de um curso de Revit: arquitetura, vistas, cotas e pranchas. Esboços de estrutura, elétrica e hidrossanitária em andamento.</p>
       <sub><b>Python · pyRevit · Revit API</b></sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>Auxiliar de Engenharia</h3>
       <p><i>Repositório privado</i></p>
       <p>Calculadoras de campo e gestão de obra para engenharia civil, com motor de cálculo em Python puro (unidades validadas com Pint, testes com Hypothesis) e dossiê auditável.</p>
@@ -138,8 +156,7 @@ Projetos de automação voltados a engenharia civil e modelagem BIM. Os reposit�
 
 Projetos pessoais em evolução, sem links enquanto os repositórios forem privados.
 
-- **Registro de Ponto**: controle de marcações com máquina de estados, banco de horas e trilha auditável. `Java 21 · Spring Boot · PostgreSQL 17 · Railway`
-- **Gerente de Contas**: painel de assinaturas e contas recorrentes com isolamento de dados por usuário no banco (Row-Level Security) e autenticação com Better Auth. `Next.js · TypeScript · Better Auth · PostgreSQL (RLS) · Railway`
+- **Gerente de Contas**: painel compartilhado de despesas da casa, com assinaturas, contas recorrentes, parcelamentos e projeção de 12 meses; dados isolados por casa (`household_id`) no banco (Row-Level Security) e autenticação com Better Auth. `Next.js · TypeScript · Better Auth · PostgreSQL (RLS) · Railway`
 - **Health Tracker Infantil**: histórico de saúde infantil com verificação de posse dos dados em toda consulta no servidor. `Next.js · TypeScript · Prisma · Zod · PostgreSQL`
 - **Laboratórios de arquitetura**: estudos de microsserviços, análise de dados de supply chain e simulação de integração ERP.
 
@@ -251,6 +268,7 @@ Sistemas desenvolvidos no contexto corporativo de Controle Interno. Como os repo
       <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
       <img src="https://img.shields.io/badge/Railway-161B22?style=flat-square&logo=railway&logoColor=white" alt="Railway" />
       <img src="https://img.shields.io/badge/Google_Cloud-161B22?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+      <img src="https://img.shields.io/badge/Terraform-161B22?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
       <img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
     </td>
   </tr>
